@@ -6,6 +6,10 @@ works on your phone.**
 
 **[Open Your Place →](https://yourplace3d.github.io/3d-city/)** · [How it works](https://yourplace3d.github.io/3d-city/about/) · [Changelog](CHANGELOG.md)
 
+**On iPhone:** [Your Place in the App Store](https://apps.apple.com/us/app/your-place-3d-print-any-place/id6852418347).
+Record your own route and turn it into a 3D map. Free, with yearly plans for bigger areas, stands and medals.
+Not in every country yet.
+
 <p>
   <img src="public/screenshot.jpg" alt="Your Place showing Stuttgart as a 3D model on its valley terrain, with the settings panel open" width="73%" />
   <img src="public/screenshot-phone.jpg" alt="Your Place on a phone, showing Lisbon’s hills and the river Tagus" width="24%" />
